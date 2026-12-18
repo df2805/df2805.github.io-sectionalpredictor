@@ -337,182 +337,151 @@
 
 <script>
 const SECTIONALS = {
-  "Crown Point": {
-    hostDefault: "Crown Point",
-    teams: [
-      { name: "Crown Point", rating: 95.46 },
-      { name: "Lake Central", rating: 77.50 },
-      { name: "Hammond Central", rating: 60.69 },
-      { name: "Munster", rating: 59.65 },
-      { name: "Hammond Morton", rating: 52.39 }
-    ]
-  },
+ "Lake Central": {
+  hostDefault: "Lake Central",
+  teams: [
+    { name: "Crown Point", rating: 87.55 },
+    { name: "Munster", rating: 73.70 },
+    { name: "Lake Central", rating: 56.44 },
+    { name: "Hammond Central", rating: 54.66 },
+    { name: "Hammond Morton", rating: 51.02 }
+  ]
+},
 
-  "Chesterton": {
-    hostDefault: "Chesterton",
-    teams: [
-      { name: "Chesterton", rating: 90.02 },
-      { name: "Portage", rating: 80.66 },
-      { name: "Valparaiso", rating: 73.02 },
-      { name: "Merrillville", rating: 66.05 },
-      { name: "Hobart", rating: 58.91 }
-    ]
-  },
+"Valparaiso": {
+  hostDefault: "Valparaiso",
+  teams: [
+    { name: "Portage", rating: 90.31 },
+    { name: "Chesterton", rating: 76.10 },
+    { name: "Merrillville", rating: 71.06 },
+    { name: "Valparaiso", rating: 69.21 },
+    { name: "Hobart", rating: 49.07 }
+  ]
+},
 
-  "Mishawaka": {
-    hostDefault: "Mishawaka",
-    teams: [
-      { name: "South Bend St. Joseph", rating: 88.68 },
-      { name: "Penn", rating: 88.21 },
-      { name: "South Bend Riley", rating: 83.79 },
-      { name: "Michigan City", rating: 80.31 },
-      { name: "LaPorte", rating: 78.37 },
-      { name: "South Bend Adams", rating: 78.24 },
-      { name: "Mishawaka", rating: 60.69 }
-    ]
-  },
+"LaPorte": {
+  hostDefault: "LaPorte",
+  teams: [
+    { name: "South Bend St. Joseph", rating: 89.49 },
+    { name: "Penn", rating: 86.17 },
+    { name: "South Bend Riley", rating: 85.93 },
+    { name: "Michigan City", rating: 77.99 },
+    { name: "LaPorte", rating: 65.32 },
+    { name: "South Bend Adams", rating: 64.14 },
+    { name: "Mishawaka", rating: 50.89 }
+  ]
+},
 
-  "Elkhart": {
-    hostDefault: "Elkhart",
-    teams: [
-      { name: "Northridge", rating: 87.20 },
-      { name: "Warsaw", rating: 76.39 },
-      { name: "Goshen", rating: 74.19 },
-      { name: "Elkhart", rating: 72.65 },
-      { name: "Concord", rating: 59.04 }
-    ]
-  },
+"Elkhart": {
+  hostDefault: "Elkhart",
+  teams: [
+    { name: "Warsaw", rating: 84.77 },
+    { name: "Elkhart", rating: 81.07 },
+    { name: "Northridge", rating: 75.42 },
+    { name: "Goshen", rating: 57.36 },
+    { name: "Concord", rating: 57.28 }
+  ]
+},
 
-  "Fort Wayne Northrop": {
-    hostDefault: "Fort Wayne Northrop",
-    teams: [
-      { name: "Fort Wayne Snider", rating: 86.33 },
-      { name: "Carroll (Fort Wayne)", rating: 78.49 },
-      { name: "Fort Wayne North", rating: 73.40 },
-      { name: "Fort Wayne Northrop", rating: 65.32 }
-    ]
-  },
+"Fort Wayne Snider": {
+  hostDefault: "Fort Wayne Snider",
+  teams: [
+    { name: "Fort Wayne Snider", rating: 76.76 },
+    { name: "Fort Wayne North", rating: 74.09 },
+    { name: "Carroll (Fort Wayne)", rating: 72.10 },
+    { name: "Fort Wayne Northrop", rating: 54.88 }
+  ]
+},
 
-  "Huntington North": {
-    hostDefault: "Huntington North",
-    teams: [
-      { name: "Homestead", rating: 85.24 },
-      { name: "Fort Wayne South", rating: 84.08 },
-      { name: "Huntington North", rating: 80.23 },
-      { name: "Fort Wayne Wayne", rating: 75.68 }
-    ]
-  },
+"Fort Wayne South": {
+  hostDefault: "Fort Wayne South",
+  teams: [
+    { name: "Homestead", rating: 94.69 },
+    { name: "Fort Wayne South", rating: 90.16 },
+    { name: "Huntington North", rating: 68.89 },
+    { name: "Fort Wayne Wayne", rating: 63.31 }
+  ]
+},
 
-  "Lafayette Jeff": {
-    hostDefault: "Lafayette Jeff",
-    teams: [
-      { name: "Harrison (West Lafayette)", rating: 82.62 },
-      { name: "Kokomo", rating: 78.97 },
-      { name: "Lafayette Jeff", rating: 76.29 },
-      { name: "McCutcheon", rating: 60.46 }
-    ]
-  },
+"Kokomo": {
+  hostDefault: "Kokomo",
+  teams: [
+    { name: "Kokomo", rating: 84.84 },
+    { name: "Lafayette Jeff", rating: 83.07 },
+    { name: "Harrison (West Lafayette)", rating: 74.29 },
+    { name: "McCutcheon", rating: 68.63 }
+  ]
+},
 
-  "Noblesville": {
-    hostDefault: "Noblesville",
-    teams: [
-      { name: "Fishers", rating: 102.36 },
-      { name: "Carmel", rating: 95.58 },
-      { name: "Zionsville", rating: 89.76 },
-      { name: "Westfield", rating: 88.96 },
-      { name: "Hamilton Southeastern", rating: 88.57 },
-      { name: "Noblesville", rating: 87.45 }
-    ]
-  },
+"Carmel": {
+  hostDefault: "Carmel",
+  teams: [
+    { name: "Fishers", rating: 88.43 },
+    { name: "Zionsville", rating: 90.67 },
+    { name: "Noblesville", rating: 87.34 },
+    { name: "Westfield", rating: 87.03 },
+    { name: "Hamilton Southeastern", rating: 87.30 },
+    { name: "Carmel", rating: 87.09 }
+  ]
+},
 
-  "Greenfield-Central": {
-    hostDefault: "Greenfield-Central",
-    teams: [
-      { name: "Mount Vernon (Fortville)", rating: 94.88 },
-      { name: "Pendleton Heights", rating: 87.85 },
-      { name: "Anderson", rating: 85.69 },
-      { name: "Greenfield-Central", rating: 74.77 },
-      { name: "Muncie Central", rating: 73.35 },
-      { name: "Richmond", rating: 62.29 }
-    ]
-  },
+"Muncie Central": {
+  hostDefault: "Muncie Central",
+  teams: [
+    { name: "Mount Vernon (Fortville)", rating: 86.30 },
+    { name: "Anderson", rating: 85.83 },
+    { name: "Muncie Central", rating: 82.65 },
+    { name: "Pendleton Heights", rating: 81.28 },
+    { name: "Greenfield-Central", rating: 71.81 },
+    { name: "Richmond", rating: 70.23 }
+  ]
+},
 
-  "Indianapolis Arsenal Tech": {
-    hostDefault: "Indianapolis Arsenal Tech",
-    teams: [
-      { name: "Lawrence North", rating: 93.71 },
-      { name: "Lawrence Central", rating: 83.53 },
-      { name: "North Central (Indianapolis)", rating: 79.89 },
-      { name: "Warren Central", rating: 76.18 },
-      { name: "Indianapolis Arsenal Tech", rating: 70.63 }
-    ]
-  },
+"North Central (Indianapolis)": {
+  hostDefault: "North Central (Indianapolis)",
+  teams: [
+    { name: "Lawrence North", rating: 85.99 },
+    { name: "Warren Central", rating: 81.18 },
+    { name: "North Central (Indianapolis)", rating: 81.14 },
+    { name: "New Palestine", rating: 79.45 },
+    { name: "Lawrence Central", rating: 76.77 },
+    { name: "Indianapolis Arsenal Tech", rating: 60.13 }
+  ]
+},
 
-  "Plainfield": {
-    hostDefault: "Plainfield",
-    teams: [
-      { name: "Plainfield", rating: 100.12 },
-      { name: "Pike", rating: 98.57 },
-      { name: "Ben Davis", rating: 90.47 },
-      { name: "Brownsburg", rating: 86.12 },
-      { name: "Avon", rating: 79.44 }
-    ]
-  },
+"Brownsburg": {
+  hostDefault: "Brownsburg",
+  teams: [
+    { name: "Brownsburg", rating: 86.81 },
+    { name: "Plainfield", rating: 87.46 },
+    { name: "Ben Davis", rating: 83.76 },
+    { name: "Pike", rating: 84.69 },
+    { name: "Avon", rating: 78.62 },
+    { name: "Mooresville", rating: 74.40 }
+  ]
+},
 
-  "Mooresville": {
-    hostDefault: "Mooresville",
-    teams: [
-      { name: "Decatur Central", rating: 84.52 },
-      { name: "Franklin Central", rating: 80.08 },
-      { name: "Center Grove", rating: 76.84 },
-      { name: "Southport", rating: 74.92 },
-      { name: "Mooresville", rating: 68.58 },
-      { name: "Perry Meridian", rating: 65.97 }
-    ]
-  },
+"Franklin Central": {
+  hostDefault: "Franklin Central",
+  teams: [
+    { name: "Perry Meridian", rating: 85.61 },
+    { name: "Decatur Central", rating: 83.96 },
+    { name: "Franklin Central", rating: 82.97 },
+    { name: "Center Grove", rating: 82.23 },
+    { name: "Greenwood", rating: 72.30 },
+    { name: "Southport", rating: 65.50 }
+  ]
+},
 
-  "Martinsville": {
-    hostDefault: "Martinsville",
-    teams: [
-      { name: "Terre Haute North", rating: 89.19 },
-      { name: "Bloomington South", rating: 83.31 },
-      { name: "Bloomington North", rating: 78.21 },
-      { name: "Martinsville", rating: 63.91 },
-      { name: "Terre Haute South", rating: 61.10 }
-    ]
-  },
-
-  "Columbus North": {
-    hostDefault: "Columbus North",
-    teams: [
-      { name: "Whiteland", rating: 85.40 },
-      { name: "Columbus North", rating: 79.05 },
-      { name: "Columbus East", rating: 74.32 },
-      { name: "Franklin", rating: 72.71 },
-      { name: "East Central", rating: 71.86 }
-    ]
-  },
-
-  "Seymour": {
-    hostDefault: "Seymour",
-    teams: [
-      { name: "New Albany", rating: 91.06 },
-      { name: "Floyd Central", rating: 81.81 },
-      { name: "Jeffersonville", rating: 78.20 },
-      { name: "Scottsburg", rating: 72.04 },
-      { name: "Bedford North Lawrence", rating: 66.48 },
-      { name: "Seymour", rating: 64.37 }
-    ]
-  },
-
-  "Evansville North": {
-    hostDefault: "Evansville North",
-    teams: [
-      { name: "Evansville North", rating: 83.53 },
-      { name: "Evansville Reitz", rating: 72.20 },
-      { name: "Evansville Harrison", rating: 72.18 },
-      { name: "Castle", rating: 62.25 }
-    ]
+"Terre Haute North": {
+  hostDefault: "Terre Haute North",
+  teams: [
+    { name: "Bloomington South", rating: 84.17 },
+    { name: "Terre Haute North", rating: 87.49 },
+    { name: "Bloomington North", rating: 82.77 },
+    { name: "Terre Haute South", rating: 76.59 },
+    { name: "Martinsville", rating: 58.13 }
+  ]
   }
 };
 </script>
